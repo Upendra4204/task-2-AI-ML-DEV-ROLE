@@ -1,0 +1,32 @@
+[
+{
+"title": "Simple Onion & Egg Scramble",
+"ingredients": ["egg", "onion", "salt", "pepper", "butter"],
+"steps": [
+"Chop the onion finely.",
+"Heat butter in a pan and saute the onion until translucent.",
+"Beat the eggs with salt and pepper.",
+"Pour the eggs into the pan and scramble until just set.",
+"Serve hot with toast."
+]
+},
+{
+"title": "Onion Omelette",
+"ingredients": ["egg", "onion", "salt", "oil", "cheese (optional)"],
+"steps": [
+"Slice onion and saute in a little oil until soft.",
+"Beat eggs and pour over the onions.",
+"Add cheese if using, fold when set and serve."
+]
+},
+{
+"title": "Egg Fried Rice",
+"ingredients": ["egg", "onion", "rice", "soy sauce", "oil"],
+"steps": [
+"Use leftover cold rice for best results.",
+"Scramble eggs in a hot pan and set aside.",
+"Saute onions, add rice, then soy sauce and mix.",
+"Add scrambled eggs back, toss and serve."
+]
+}
+]

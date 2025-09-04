@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+transformers>=4.41.0
+torch
+scikit-learn
+pydantic
+python-multipart
+jinja2
+requests
+groq 
+python-dotenv
